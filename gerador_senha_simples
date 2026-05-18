@@ -1,0 +1,14 @@
+
+import random
+
+caracteres = "abcdefghijklmnopqrstuvwxyz123456789"
+
+senha = ""
+
+for i in range(8):
+    senha += random.choice(caracteres)
+
+print("Senha gerada:", senha)
+print("Mostra:")
+print("Logica basica")
+print("Seguranca simples")
